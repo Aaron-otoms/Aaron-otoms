@@ -19,4 +19,4 @@ My approach combines curiosity, technical skill, and business understanding — 
 LinkedIn: [https://www.linkedin.com/in/aaron-otomofa/]
 Email: [(mailto:Aaronotomofa@gmail.com)]
 
- 📌 Check out my pinned repositories below for examples of my SQL and data analysis work.
+ 📌 Check out my pinned repositories for examples of my data analysis work.
