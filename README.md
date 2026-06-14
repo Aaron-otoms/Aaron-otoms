@@ -17,6 +17,6 @@ My approach combines curiosity, technical skill, and business understanding — 
    
 # 🔗 Let's connect — I'm open to collaborations
 LinkedIn: [https://www.linkedin.com/in/aaron-otomofa/]
-Email: [(mailto:Aaronotomofa@gmail.com)]
+Email: [(mailto:Aaronotoms@gmail.com)]
 
  📌 Check out my pinned repositories for examples of my data analysis work.
